@@ -164,6 +164,6 @@ did nothing" when they simply never restarted.
 
 ---
 
-*Brawl Stars · Updated 2026-12-07 · Shared under the MIT License*
+*Brawl Stars · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- updated 2026-12-07 -->
+<!-- updated 2026-12-08 -->
